@@ -10,13 +10,13 @@ Staff enter a sale, the app calculates the total with 8% tax and saves it to a M
 
 | Dashboard | Purchase |
 |---|---|
-| ![Dashboard](screenshots/1_dashboard.png) | ![Purchase](screenshots/2_purchase.png) |
+| ![Dashboard](1_dashboard.png) | ![Purchase](2_purchase.png) |
 
 | Search | All transactions |
 |---|---|
-| ![Search](screenshots/3_search.png) | ![Display](screenshots/4_display.png) |
+| ![Search](3_search.png) | ![Display](4_display.png) |
 
-![Chart](screenshots/5_chart.png)
+![Chart](5_chart.png)
 
 *Screenshots show sample data entered through the app's Purchase screen.*
 
